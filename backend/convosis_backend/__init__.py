@@ -1,2 +1,0 @@
-# Convosis Backend Package
-
